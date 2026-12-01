@@ -9,6 +9,7 @@ Acid · breaks · jungle · drum'n'bass · rave · warped funk · IDM<br>
 <a href="https://drophlex.github.io/dark-funk-durcal-synt-fm1/web/DarkFunkDurcalSynt.html"><img src="https://img.shields.io/badge/PLAY%20NOW-IN%20THE%20BROWSER-ff4a1c?style=for-the-badge" alt="Play now"></a>
 <a href="https://drophlex.github.io/dark-funk-durcal-synt-fm1/install/DarkFunkDurcal-Installer.html"><img src="https://img.shields.io/badge/M--VAVE%20FM--1-INSTALL%20IN%201%20CLICK-c2412f?style=for-the-badge" alt="Install on the FM-1"></a>
 <a href="https://drophlex.github.io/dark-funk-durcal-synt-fm1/plugin.html"><img src="https://img.shields.io/badge/PLUGIN-VST3%20%C2%B7%20AU%20%C2%B7%20MAC%20%C2%B7%20WINDOWS-2fb8ff?style=for-the-badge" alt="Plugin"></a>
+<a href="https://drophlex.github.io/dark-funk-durcal-synt-fm1/docs/fm1-demo.mp4"><img src="https://img.shields.io/badge/%E2%96%B6%20WATCH-THE%2050%20s%20FM--1%20DEMO-ffffff?style=for-the-badge&labelColor=e8613f" alt="Watch the FM-1 demo"></a>
 </p>
 <p align="center">
 <a href="https://drophlex.github.io/dark-funk-durcal-synt-fm1/"><b>🌐 Website</b></a> ·
