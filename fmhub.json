@@ -1,9 +1,10 @@
 {
-  "what": "Dark funk on the FM-1. Pick two of 15 styles and RITUAL summons a whole 4-track song in one press, always in key: acid lines, chopped breaks, warped funk. Mutes, stutter, build and drop for live sets, NEXT suggests your next phrase, a tape echo, and an eye on screen that burns with the music.",
+  "what": "One press, a whole dark-funk track. Pick two of 15 styles and RITUAL summons all 4 tracks at once, always in key: acid, chopped breaks, jungle, warped funk. Play it live with mutes, stutter, build and drop; NEXT suggests your next phrase, DICE rolls everything, and an eye on screen burns with it.",
   "author": "Polaris Sound Lab",
   "kinds": [
     "groove"
   ],
+  "video": "https://drophlex.github.io/dark-funk-durcal-synt-fm1/docs/fm1-demo.mp4",
   "play": "https://drophlex.github.io/dark-funk-durcal-synt-fm1/web/DarkFunkDurcalSynt.html",
   "editor": "https://drophlex.github.io/dark-funk-durcal-synt-fm1/web/DarkFunkDurcal-MIDI-Ritual.html",
   "cheat": "https://drophlex.github.io/dark-funk-durcal-synt-fm1/manual/DarkFunkDurcal-Manual-EN.pdf",

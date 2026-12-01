@@ -2269,8 +2269,38 @@ static void al_table(void)
             al_count, al_nst, al_fail, al_lost);
 }
 
+/* ---- FM1_DEMO: the hub video (tests/fm1_demo.inc) */
+#define DM_UI() do { ui_input(); ui_leds(); ui_draw(); } while (0)
+#define DM_PAL UI_DURCAL_INDEX
+#include "fm1_demo.inc"
+static void demo_script(void)
+{
+    go_title_page("RITUAL");
+    dfd.a = 0; dfd.b = 1; dfd.fusion = 30; dfd.chaos = 50;
+    dm_for(1.2); dm_press(B_OCTUP); transport_req = 1; dm_for(6.5);
+    dm_cap("RITUAL - two styles, one press: a whole song, in key");
+    dm_turn(EN_K1, 11); dm_turn(EN_K2, 1); dm_for(0.8); dm_press(B_OCTUP); dm_for(6.0);
+    dm_cap("WARPED FUNK x JUNGLE - acid, chopped breaks, tape echo");
+    go_title_page("LIVE"); dm_for(1.0);
+    dm_turn(EN_K1, 2); dm_for(2.2); dm_turn(EN_K1, -2); dm_turn(EN_K2, 2); dm_for(2.0); dm_turn(EN_K2, -2);
+    dm_turn(EN_K3, 12); dm_for(2.0); dm_press(B_OCTUP); dm_for(1.6); dm_press(B_OCTUP); dm_turn(EN_K3, -12); dm_for(2.0);
+    dm_cap("LIVE - mutes, stutter, build... and DROP");
+    go_title_page("NEXT"); dm_for(0.8);
+    dm_turn(EN_K1, 1); dm_for(3.0); dm_turn(EN_K1, 1); dm_for(3.0);
+    dm_cap("NEXT - it suggests your next phrase");
+    go_title_page("DICE"); dm_for(0.6); dm_press(B_OCTUP); dm_for(6.0);
+    dm_cap("DICE - roll everything, a new track every time");
+    go_title_page("RITUAL"); dm_turn(EN_K4, 20); dm_for(5.0);
+    dm_cap("CHAOS up - the eye burns with the music");
+    transport_req = 2; dm_for(1.2);
+    dm_cap("Free and open source - made in Merida");
+}
+
+/* ---- end FM1_DEMO */
 int main(int argc, char **argv)
 {
+    if (getenv("FM1_DEMO")) { fm1_demo(getenv("FM1_DEMO"), 3300u); return 0; }
+    if (getenv("FM1_DEMO")) { fm1_demo(getenv("FM1_DEMO"), 4500u); return 0; }
     const char *out = argc > 1 ? argv[1] : "build/ui_new";
     char path[600];
     uint32_t p, s;
