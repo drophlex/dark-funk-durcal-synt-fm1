@@ -1,7 +1,7 @@
 name: Build Dark Funk Durcal Synt for the FM-1
 on:
   push:
-    branches: [main]
+    branches: [main, pruebas]
     paths: ['firmware-src/**', 'web/**', 'tools/make_installer.py', '.github/workflows/build.yml']
   workflow_dispatch:
 permissions:
@@ -9,7 +9,7 @@ permissions:
   actions: write
 concurrency: { group: build, cancel-in-progress: false }
 env:
-  VERSION: 1.8.2-dfd11
+  VERSION: 1.8.2-dfd12
   IDENTITY: FM-1_904
 jobs:
   firmware:
@@ -51,14 +51,15 @@ jobs:
             DarkFunkDurcal.fwsc
             install/DarkFunkDurcal-Installer.html
       - name: Keep the installer in the repo (for the web link)
+        if: github.ref == 'refs/heads/main'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
           git add -A install
           git commit -m "Installer Dark Funk Durcal $VERSION ($IDENTITY), built by CI" || exit 0
-          git pull --rebase -q origin main
-          git push
+          git push || (git pull --rebase --autostash -q origin main && git push)
       - name: Release
+        if: github.ref == 'refs/heads/main'
         env: { GH_TOKEN: "${{ github.token }}" }
         run: |
           set -e
@@ -72,5 +73,16 @@ jobs:
           (cd web && zip -q -9 ../DarkFunkDurcalSynt-Web.zip DarkFunkDurcalSynt.html DarkFunkDurcal-MIDI-Ritual.html)
           gh release upload $T web/DarkFunkDurcalSynt.html web/DarkFunkDurcal-MIDI-Ritual.html DarkFunkDurcalSynt-Web.zip --clobber
       - name: The Firmware Hub's signed build of this release ("Built from source", hub.yml)
+        if: github.ref == 'refs/heads/main'
         env: { GH_TOKEN: '${{ github.token }}' }
         run: gh workflow run hub.yml -R "$GITHUB_REPOSITORY" --ref "v${{ env.VERSION }}"
+      - name: "A test build on the pruebas branch (pruebas/ - no release, the Firmware Hub does not see it)"
+        if: github.ref == 'refs/heads/pruebas'
+        run: |
+          mkdir -p pruebas
+          cp "install/DarkFunkDurcal-Installer.html" "pruebas/DarkFunkDurcal-FM1-Installer-PRUEBA.html"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898+github-actions[bot]@users.noreply.github.com"
+          git add pruebas
+          git commit -m "DarkFunkDurcal-FM1: test installer $VERSION (pruebas, built by CI)" || exit 0
+          git push origin HEAD:pruebas || (git pull --rebase --autostash -X theirs origin pruebas && git push origin HEAD:pruebas)
