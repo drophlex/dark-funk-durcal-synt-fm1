@@ -23,6 +23,10 @@ Everything comes **in English**; each one has a button to switch to **Spanish**:
 
 ---
 
+> **★ Like it? Rate it on [The Firmware Hub](https://thefirmwarehub.com/firmware/darkfunkdurcalsynt/)** – one click, and it helps other FM-1 players find it.
+>
+> **★ ¿Te gusta? Califícalo en [The Firmware Hub](https://thefirmwarehub.com/firmware/darkfunkdurcalsynt/)** – un clic, y ayuda a que otros lo encuentren.
+
 ## ✨ What everyone is looking for
 
 | | |
