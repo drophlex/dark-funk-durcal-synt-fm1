@@ -1667,7 +1667,7 @@ Object.assign(ES,{'◉ LIVE':'◉ EN VIVO','PERFORM':'TOCAR','pads 1–8 = keys 
  'If you like it, buy me a coffee':'Si te gusta, invítame un café'});
 applyLang();
 // ---- a small donation link in the corner (never in the way)
-(function(){const a=document.createElement('a');a.href='https://www.paypal.com/donate/?business=drophlex%40gmail.com&currency_code=MXN';a.target='_blank';a.rel='noopener';
+(function(){const a=document.createElement('a');a.href='https://www.paypal.com/cgi-bin/webscr?cmd=_xclick&business=drophlex%40gmail.com&item_name=Support%20Dark%20Funk%20Durcal&currency_code=MXN&no_shipping=1';a.target='_blank';a.rel='noopener';
   a.id='donate';a.innerHTML='<span>♥</span> <span data-i18n="If you like it, buy me a coffee">'+t('If you like it, buy me a coffee')+'</span> · PayPal';
   a.style.cssText='position:fixed;right:10px;bottom:8px;z-index:30;font-size:11px;letter-spacing:.08em;color:var(--dim);text-decoration:none;background:rgba(14,12,11,.75);border:1px solid #2a2420;border-radius:999px;padding:3px 9px;opacity:.7';
   a.onmouseenter=()=>a.style.opacity=1;a.onmouseleave=()=>a.style.opacity=.7;document.body.appendChild(a)})();
