@@ -136,7 +136,7 @@ Todo es **gratis y de código abierto**.
 Created at <b>POLARIS SOUND LAB</b> · Mérida, Yucatán, México<br>
 <a href="https://www.instagram.com/polaris.sound.lab/">Instagram @polaris.sound.lab</a> · <a href="https://www.youtube.com/@PolarisSoundLab">YouTube @PolarisSoundLab</a></p>
 
-<p align="right"><sub><a href="https://www.paypal.com/donate/?business=drophlex%40gmail.com&currency_code=MXN">♥ If you like it, buy me a coffee · Si te gusta, invítame un café — PayPal drophlex@gmail.com</a></sub></p>
+<p align="right"><sub><a href="https://www.paypal.com/cgi-bin/webscr?cmd=_xclick&business=drophlex%40gmail.com&item_name=Support%20Dark%20Funk%20Durcal&currency_code=MXN&no_shipping=1">♥ If you like it, buy me a coffee · Si te gusta, invítame un café — PayPal drophlex@gmail.com</a></sub></p>
 
 <details><summary><b>📂 Detalles técnicos, archivos, compilar el firmware y licencias · Technical details, files, building and licences</b></summary>
 
